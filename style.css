@@ -1,0 +1,46 @@
+#Hero img{
+    width: 100vw;
+}
+header{
+    padding: 0%;
+    margin-top: 0%;
+    height: 120px;
+    text-align: center;
+    background-color: #1ADFC5; }
+nav ul{
+    list-style: none;
+    display: flex;  
+    justify-content: space-around;
+}
+nav li a{
+    text-decoration: none;
+    color: Black;
+    font-size: larger;
+}
+#logo{
+    color: Black;
+    font-size: larger;
+
+}
+#Hero h2{
+    color: rgb(3, 94, 89);
+    text-align: center;
+    font-size: 50px;
+}
+body{
+    margin: 0%;
+    background-color: rgb(190, 222, 233);
+}
+#about h2 , #contact h2 , #career h2{
+    text-align: center;
+    background-color: #1ADFC5;
+}
+#about , #contact , #career{
+    margin: 10px;
+    height: 100px;
+}
+footer{
+    text-align: center;
+    text-decoration: solid;
+    font-weight: bold;
+}
